@@ -1,0 +1,7 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,8790,8790
+Total Columns,10,10
+Duplicate Rows,0,0
+Missing Values,0,11665
+Director - Not Given,2588,0
+Country - Not Given,287,0
